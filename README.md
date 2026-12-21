@@ -24,3 +24,6 @@ Systems & security-focused developer based in Egypt — building crash-hardened 
 - **[`byahmadammar/rustyfiles-ce`](https://github.com/byahmadammar/rustyfiles-ce)** — Upstream integration & PR staging fork *(for the standalone Portable release, see **[AegisFiles](https://github.com/byahmadammar/aegisfiles)**)*.
 
 **Focus Areas:** `Rust` · `Win32 & NTFS Internals` · `Data Integrity & Crash Recovery` · `Application Security & Privacy` · `Arabic / BiDi Systems`
+
+## Featured Release
+- **[BuildReap](https://github.com/byahmadammar/buildreap)** (`v1.0.0`) — Safe portable Rust developer & AI model bloat reclaimer for Windows (GPU GUI, `ratatui` TUI, CLI & MCP server; SHA-256 dry-run plans, TOCTOU lock, junction escape immunity).
