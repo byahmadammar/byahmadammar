@@ -1,0 +1,34 @@
+<svg id="svg-buildreap-adaptive" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="svg-buildreap-adaptive-title">
+  <title id="svg-buildreap-adaptive-title">BuildReap Logo</title>
+  <style>
+    #svg-buildreap-adaptive {
+      --plate: #0F1623;
+      --frame: #22324B;
+      --ink: #F1F5F9;
+      --accent: #34D399;
+    }
+    @media (prefers-color-scheme: light) {
+      #svg-buildreap-adaptive {
+        --plate: #FFFFFF;
+        --frame: #C8D5E6;
+        --ink: #0B1220;
+        --accent: #047857;
+      }
+    }
+    #svg-buildreap-adaptive .plate { fill: var(--plate); stroke: var(--frame); stroke-width: 6; }
+    #svg-buildreap-adaptive .inner-frame { fill: none; stroke: var(--frame); stroke-width: 2; opacity: 0.55; }
+    #svg-buildreap-adaptive .ink { fill: var(--ink); }
+    #svg-buildreap-adaptive .accent { fill: var(--accent); }
+  </style>
+  <path class="plate" d="M 92 32 H 420 L 480 92 V 420 L 420 480 H 92 L 32 420 V 92 Z"/>
+  <path class="inner-frame" d="M 100 48 H 412 L 464 100 V 412 L 412 464 H 100 L 48 412 V 100 Z"/>
+  <path class="accent" d="M 92 48 H 132 V 56 H 92 Z"/>
+  <g id="svg-buildreap-adaptive-emblem">
+    <path class="ink" d="M 124 346 H 388 L 400 358 V 378 L 388 390 H 124 L 112 378 V 358 Z"/>
+    <path class="ink" d="M 112 260 H 192 L 148 304 H 112 Z"/>
+    <path class="ink" d="M 112 174 H 278 L 234 218 H 112 Z"/>
+    <path class="accent" d="M 274 260 H 400 V 304 H 230 Z"/>
+    <path class="accent" d="M 360 174 H 400 V 218 H 316 Z"/>
+    <path class="accent" d="M 358 114 H 400 L 234 280 L 172 322 L 194 278 Z"/>
+  </g>
+</svg>
