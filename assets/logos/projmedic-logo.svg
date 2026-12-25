@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="projmedic-logo-title projmedic-logo-desc">
+  <title id="projmedic-logo-title">ProjMedic Logo</title>
+  <desc id="projmedic-logo-desc">Geometric dark-mode hexagonal shield emblem featuring a precision repair cross and timeline relink nodes for Adobe Premiere Pro projects.</desc>
+  <defs>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="52%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="cross-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <linearGradient id="plate-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#0f141b" />
+    </linearGradient>
+    <radialGradient id="core-glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16" />
+      <stop offset="65%" stop-color="#a78bfa" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Dark background tile -->
+  <rect x="0" y="0" width="256" height="256" rx="44" fill="#0d1117" />
+  <rect x="1.5" y="1.5" width="253" height="253" rx="42.5" fill="none" stroke="#30363d" stroke-width="2" />
+  <rect x="0" y="0" width="256" height="256" rx="44" fill="url(#core-glow)" />
+
+  <!-- Corner tactical bracket ticks -->
+  <path d="M 32 52 L 32 32 L 52 32" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-opacity="0.6" stroke-linecap="square" />
+  <path d="M 224 52 L 224 32 L 204 32" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-opacity="0.6" stroke-linecap="square" />
+  <path d="M 32 204 L 32 224 L 52 224" fill="none" stroke="#34d399" stroke-width="2.5" stroke-opacity="0.6" stroke-linecap="square" />
+  <path d="M 224 204 L 224 224 L 204 224" fill="none" stroke="#34d399" stroke-width="2.5" stroke-opacity="0.6" stroke-linecap="square" />
+
+  <!-- Outer sharp hexagonal shield -->
+  <polygon
+    points="128,28 214,76 214,174 128,228 42,174 42,76"
+    fill="url(#plate-grad)"
+    stroke="url(#accent-grad)"
+    stroke-width="6"
+    stroke-linejoin="miter"
+  />
+  <!-- Inner hairline ring -->
+  <polygon
+    points="128,44 200,85 200,166 128,211 56,166 56,85"
+    fill="none"
+    stroke="#21262d"
+    stroke-width="2"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Timeline tracks + precision medical repair cross + relink nodes -->
+  <g>
+    <!-- Top video track bar (Premiere violet + intact cyan clip) -->
+    <rect x="74" y="80" width="38" height="10" rx="2" fill="#a78bfa" />
+    <rect x="118" y="80" width="64" height="10" rx="2" fill="#30363d" />
+
+    <!-- Center relink rail connecting left/right diamond nodes through medic cross -->
+    <line x1="78" y1="128" x2="178" y2="128" stroke="#22d3ee" stroke-width="3.5" stroke-opacity="0.55" />
+    <polygon points="78,120 86,128 78,136 70,128" fill="#f59e0b" />
+    <polygon points="178,120 186,128 178,136 170,128" fill="#34d399" />
+
+    <!-- Sharp geometric medical repair cross -->
+    <path
+      d="M 119 101 H 137 V 119 H 155 V 137 H 137 V 155 H 119 V 137 H 101 V 119 H 119 Z"
+      fill="url(#cross-grad)"
+      stroke="#0d1117"
+      stroke-width="3"
+      stroke-linejoin="miter"
+    />
+    <!-- Crisp inner precision dot -->
+    <rect x="124" y="124" width="8" height="8" rx="1" fill="#0d1117" />
+
+    <!-- Bottom repaired timeline track bar -->
+    <rect x="74" y="166" width="52" height="10" rx="2" fill="#f0f6fc" fill-opacity="0.9" />
+    <rect x="132" y="166" width="50" height="10" rx="2" fill="#34d399" />
+
+    <!-- Bottom verification chevron -->
+    <path
+      d="M 104 188 L 128 199 L 152 188"
+      fill="none"
+      stroke="url(#accent-grad)"
+      stroke-width="4.5"
+      stroke-linecap="square"
+      stroke-linejoin="miter"
+    />
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="installdiff-logo-title installdiff-logo-desc">
+  <title id="installdiff-logo-title">InstallDiff Logo</title>
+  <desc id="installdiff-logo-desc">Sharp geometric dark-mode chamfered systems emblem depicting a split before-and-after Windows installer snapshot diff with minus and plus deltas.</desc>
+  <defs>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="55%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="plate-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#0f1623" />
+    </linearGradient>
+    <radialGradient id="core-glow" cx="50%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Dark background tile -->
+  <rect x="0" y="0" width="256" height="256" rx="44" fill="#0d1117" />
+  <rect x="1.5" y="1.5" width="253" height="253" rx="42.5" fill="none" stroke="#30363d" stroke-width="2" />
+  <rect x="0" y="0" width="256" height="256" rx="44" fill="url(#core-glow)" />
+
+  <!-- Corner security registration ticks -->
+  <path d="M 32 52 L 32 32 L 52 32" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-opacity="0.6" stroke-linecap="square" />
+  <path d="M 224 52 L 224 32 L 204 32" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-opacity="0.6" stroke-linecap="square" />
+  <path d="M 32 204 L 32 224 L 52 224" fill="none" stroke="#34d399" stroke-width="2.5" stroke-opacity="0.6" stroke-linecap="square" />
+  <path d="M 224 204 L 224 224 L 204 224" fill="none" stroke="#34d399" stroke-width="2.5" stroke-opacity="0.6" stroke-linecap="square" />
+
+  <!-- Outer chamfered octagonal systems plate -->
+  <path
+    d="M 74 30 H 182 L 226 74 V 182 L 182 226 H 74 L 30 182 V 74 Z"
+    fill="url(#plate-grad)"
+    stroke="url(#accent-grad)"
+    stroke-width="5.5"
+    stroke-linejoin="miter"
+  />
+  <!-- Inner hairline chamfered ring -->
+  <path
+    d="M 80 44 H 176 L 212 80 V 176 L 176 212 H 80 L 44 176 V 80 Z"
+    fill="none"
+    stroke="#22324b"
+    stroke-width="2"
+    stroke-linejoin="miter"
+  />
+  <!-- Brand top-left horizontal accent notch -->
+  <rect x="78" y="42" width="28" height="4.5" fill="#38bdf8" />
+
+  <!-- Split Before / After Snapshot Diff Emblem -->
+  <g id="installdiff-emblem">
+    <!-- Left half-frame (BEFORE baseline) -->
+    <path
+      d="M 114 78 H 76 L 62 92 V 164 L 76 178 H 114 V 164 H 82 L 76 158 V 98 L 82 92 H 114 Z"
+      fill="#f0f6fc"
+    />
+    <!-- Minus delta bar in left bay (centered at x=100, width=34) -->
+    <rect x="83" y="122" width="34" height="12" fill="#fb7185" />
+
+    <!-- Center vertical diff scan axis -->
+    <path d="M 124 64 L 128 58 L 132 64 V 192 L 128 198 L 124 192 Z" fill="url(#accent-grad)" />
+
+    <!-- Right half-frame (AFTER snapshot) -->
+    <path
+      d="M 142 78 H 180 L 194 92 V 164 L 180 178 H 142 V 164 H 174 L 180 158 V 98 L 174 92 H 142 Z"
+      fill="#38bdf8"
+    />
+    <!-- Plus delta cross in right bay (centered at x=156, width=34, height=34) -->
+    <path
+      d="M 150 111 H 162 V 122 H 173 V 134 H 162 V 145 H 150 V 134 H 139 V 122 H 150 Z"
+      fill="#34d399"
+    />
+  </g>
+</svg>

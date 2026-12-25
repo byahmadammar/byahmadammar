@@ -1,0 +1,10 @@
+<svg id="svg-byahmadammar-dark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="svg-byahmadammar-dark-title">
+  <title id="svg-byahmadammar-dark-title">Ahmed Ammar (@byahmadammar) Monogram</title>
+  <path fill="#051026" stroke="#22324B" stroke-width="6" d="M 92 32 H 420 L 480 92 V 420 L 420 480 H 92 L 32 420 V 92 Z"/>
+  <path fill="none" stroke="#22324B" stroke-width="2" opacity="0.55" d="M 100 48 H 412 L 464 100 V 412 L 412 464 H 100 L 48 412 V 100 Z"/>
+  <path fill="#0096FD" d="M 92 48 H 132 V 56 H 92 Z"/>
+  <g id="svg-byahmadammar-dark-emblem">
+    <path fill="#0096FD" d="M 316.00 124.00 L 428.00 388.00 L 390.00 388.00 L 316.00 213.57 L 281.00 296.07 L 262.00 251.29 Z M 231.00 324.36 L 250.00 369.14 L 242.00 388.00 L 204.00 388.00 Z M 280.97 296.00 L 356.97 296.00 L 371.39 330.00 L 295.39 330.00 Z"/>
+    <path fill="#F1F5F9" d="M 196.00 124.00 L 308.00 388.00 L 270.00 388.00 L 196.00 213.57 L 122.00 388.00 L 84.00 388.00 Z M 155.03 296.00 L 222.00 296.00 L 207.58 330.00 L 140.61 330.00 Z"/>
+  </g>
+</svg>
