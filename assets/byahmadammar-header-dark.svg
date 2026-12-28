@@ -57,7 +57,7 @@
 
   <!-- Subtle Bottom Metadata -->
   <line class="divider" x1="48" y1="264" x2="716" y2="264"/>
-  <text x="48" y="288" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="12"><tspan class="brand">byahmadammar.github.io</tspan><tspan class="ink-muted">  ·  scoop bucket: byahmadammar/scoop-bucket</tspan></text>
+  <text x="48" y="288" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="12"><tspan class="brand">ahmedtechno.info</tspan><tspan class="ink-muted">  ·  scoop bucket: byahmadammar/scoop-bucket</tspan></text>
 
   <!-- Right Tool Suite Index Card -->
   <rect x="752" y="34" width="408" height="252" rx="10" class="panel"/>

@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://byahmadammar.github.io/"><img src="https://img.shields.io/badge/Portfolio-byahmadammar.github.io-0096FD?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio — byahmadammar.github.io" /></a>
+  <a href="https://ahmedtechno.info/"><img src="https://img.shields.io/badge/Portfolio-ahmedtechno.info-0096FD?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio — ahmedtechno.info" /></a>
   <a href="https://x.com/byahmadammar"><img src="https://img.shields.io/badge/X-%40byahmadammar-000000?style=flat-square&logo=x&logoColor=white" alt="X @byahmadammar" /></a>
   <a href="https://github.com/byahmadammar/scoop-bucket"><img src="https://img.shields.io/badge/Scoop-byahmadammar-4B5563?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDVoMThsLTEuNSAxM2EyIDIgMCAwMS0yIDEuOEg2LjVhMiAyIDAgMDEtMi0xLjhMMyA1em00IDRsMyAzLTMgMyAxLjQgMS40TDEyLjggMTIgOC40IDcuNiA3IDl6bTUgNWg1djJoLTV2LTJ6Ii8%2BPC9zdmc%2B" alt="Scoop Bucket" /></a>
 </p>
