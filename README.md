@@ -26,25 +26,29 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/byahmadammar/clipaegis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/clipaegis-logo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/clipaegis-logo-light.svg" /><img src="./assets/clipaegis-logo.svg" width="44" height="44" alt="ClipAegis logo" /></picture></a>&nbsp; <a href="https://github.com/byahmadammar/clipaegis"><strong>ClipAegis</strong></a><br />
-      Local-first Windows clipboard secret redactor &amp; privacy guard<br />
+      <a href="https://github.com/byahmadammar/clipaegis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/clipaegis-logo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/clipaegis-logo-light.svg" /><img src="./assets/clipaegis-logo.svg" width="44" height="44" alt="ClipAegis logo" /></picture></a>&nbsp; <a href="https://github.com/byahmadammar/clipaegis"><strong>ClipAegis</strong></a> &nbsp;<code>v1.2.0</code><br />
+      Aegis Native Light/Dark UI, DPAPI + AES-256-GCM clipboard vault, 65-rule Secret Firewall, BiDi/C1 &amp; Panic Wipe zeroization.<br />
+      <a href="https://ahmedtechno.info/clipaegis/">ahmedtechno.info/clipaegis/</a> &nbsp;&middot;&nbsp; <a href="https://github.com/byahmadammar/clipaegis">GitHub</a><br />
       <img src="https://img.shields.io/badge/Rust-Security-0F1623?style=flat-square&logo=rust&logoColor=white" alt="Rust · Security" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/byahmadammar/persistwatch"><img src="./assets/logos/persistwatch-logo.svg" width="44" height="44" alt="PersistWatch logo" /></a>&nbsp; <a href="https://github.com/byahmadammar/persistwatch"><strong>PersistWatch</strong></a><br />
-      Windows persistence &amp; autostart security monitor in Rust<br />
+      <a href="https://github.com/byahmadammar/persistwatch"><img src="./assets/logos/persistwatch-logo.svg" width="44" height="44" alt="PersistWatch logo" /></a>&nbsp; <a href="https://github.com/byahmadammar/persistwatch"><strong>PersistWatch</strong></a> &nbsp;<code>v1.1.0</code><br />
+      Read-only Windows persistence auditor with Aegis Native TUI + Forensic Inspector and Zero-JS CSP HTML reports.<br />
+      <a href="https://ahmedtechno.info/persistwatch/">ahmedtechno.info/persistwatch/</a> &nbsp;&middot;&nbsp; <a href="https://github.com/byahmadammar/persistwatch">GitHub</a><br />
       <img src="https://img.shields.io/badge/Rust-Security-0F1623?style=flat-square&logo=rust&logoColor=white" alt="Rust · Security" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/byahmadammar/agentscrub"><img src="./assets/logos/agentscrub-logo.svg" width="44" height="44" alt="AgentScrub logo" /></a>&nbsp; <a href="https://github.com/byahmadammar/agentscrub"><strong>AgentScrub</strong></a><br />
-      Fast Rust CLI &amp; MCP server that compresses and redacts noisy coding-agent logs<br />
+      <a href="https://github.com/byahmadammar/agentscrub"><img src="./assets/logos/agentscrub-logo.svg" width="44" height="44" alt="AgentScrub logo" /></a>&nbsp; <a href="https://github.com/byahmadammar/agentscrub"><strong>AgentScrub</strong></a> &nbsp;<code>v0.2.0</code><br />
+      Agent log compressor, C1/OSC 52/BiDi &amp; secret-smuggling redactor with Aegis Native tabular <code>--stats</code> audit and MCP server.<br />
+      <a href="https://ahmedtechno.info/agentscrub/">ahmedtechno.info/agentscrub/</a> &nbsp;&middot;&nbsp; <a href="https://github.com/byahmadammar/agentscrub">GitHub</a><br />
       <img src="https://img.shields.io/badge/Rust-CLI%20%C2%B7%20MCP-0F1623?style=flat-square&logo=rust&logoColor=white" alt="Rust · CLI · MCP" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/byahmadammar/netledger"><img src="./assets/logos/netledger-logo.svg" width="44" height="44" alt="NetLedger logo" /></a>&nbsp; <a href="https://github.com/byahmadammar/netledger"><strong>NetLedger</strong></a><br />
-      Lightweight Windows per-process network &amp; connection auditor in Rust<br />
+      <a href="https://github.com/byahmadammar/netledger"><img src="./assets/logos/netledger-logo.svg" width="44" height="44" alt="NetLedger logo" /></a>&nbsp; <a href="https://github.com/byahmadammar/netledger"><strong>NetLedger</strong></a> &nbsp;<code>v0.2.0</code><br />
+      Read-only Windows per-process outbound connection auditor with Aegis Native Graphite TUI, live Inspector &amp; FCrDNS.<br />
+      <a href="https://ahmedtechno.info/netledger/">ahmedtechno.info/netledger/</a> &nbsp;&middot;&nbsp; <a href="https://github.com/byahmadammar/netledger">GitHub</a><br />
       <img src="https://img.shields.io/badge/Rust-Security-0F1623?style=flat-square&logo=rust&logoColor=white" alt="Rust · Security" />
     </td>
   </tr>
@@ -55,33 +59,39 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/byahmadammar/aegisfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/aegisfiles-logo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/aegisfiles-logo-light.svg" /><img src="./assets/aegisfiles-logo.svg" width="44" height="44" alt="AegisFiles logo" /></picture></a>&nbsp; <a href="https://github.com/byahmadammar/aegisfiles"><strong>AegisFiles</strong></a><br />
-      Security-hardened native file manager for Windows<br />
+      <a href="https://github.com/byahmadammar/aegisfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/aegisfiles-logo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/aegisfiles-logo-light.svg" /><img src="./assets/aegisfiles-logo.svg" width="44" height="44" alt="AegisFiles logo" /></picture></a>&nbsp; <a href="https://github.com/byahmadammar/aegisfiles"><strong>AegisFiles</strong></a> &nbsp;<code>v1.3.3</code><br />
+      Zero-footprint portable Windows 11 file manager with built-in Aegis Native &amp; Graphite themes (9-surface WCAG AA+/AAA).<br />
+      <a href="https://ahmedtechno.info/aegisfiles/">ahmedtechno.info/aegisfiles/</a> &nbsp;&middot;&nbsp; <a href="https://github.com/byahmadammar/aegisfiles">GitHub</a><br />
       <img src="https://img.shields.io/badge/Rust-Systems-0F1623?style=flat-square&logo=rust&logoColor=white" alt="Rust · Systems" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/byahmadammar/buildreap"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buildreap-logo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buildreap-logo-light.svg" /><img src="./assets/buildreap-logo.svg" width="44" height="44" alt="BuildReap logo" /></picture></a>&nbsp; <a href="https://github.com/byahmadammar/buildreap"><strong>BuildReap</strong></a><br />
-      Fast Rust build-artifact &amp; disk space reclaimer for developer workspaces<br />
+      <a href="https://github.com/byahmadammar/buildreap"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buildreap-logo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/buildreap-logo-light.svg" /><img src="./assets/buildreap-logo.svg" width="44" height="44" alt="BuildReap logo" /></picture></a>&nbsp; <a href="https://github.com/byahmadammar/buildreap"><strong>BuildReap</strong></a> &nbsp;<code>v1.2.0</code><br />
+      Dev &amp; AI cache reclaimer: 77 verified rules, Aegis Native GUI/TUI + Zero-JS CSP HTML reports, SHA-256 dry-run plans &amp; MCP.<br />
+      <a href="https://ahmedtechno.info/buildreap/">ahmedtechno.info/buildreap/</a> &nbsp;&middot;&nbsp; <a href="https://github.com/byahmadammar/buildreap">GitHub</a><br />
       <img src="https://img.shields.io/badge/Rust-Developer%20Tools-0F1623?style=flat-square&logo=rust&logoColor=white" alt="Rust · Developer Tools" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/byahmadammar/installdiff"><img src="./assets/logos/installdiff-logo.svg" width="44" height="44" alt="InstallDiff logo" /></a>&nbsp; <a href="https://github.com/byahmadammar/installdiff"><strong>InstallDiff</strong></a><br />
-      Windows installer &amp; system-state diff tool in Rust<br />
+      <a href="https://github.com/byahmadammar/installdiff"><img src="./assets/logos/installdiff-logo.svg" width="44" height="44" alt="InstallDiff logo" /></a>&nbsp; <a href="https://github.com/byahmadammar/installdiff"><strong>InstallDiff</strong></a> &nbsp;<code>v1.1.0</code><br />
+      Windows installer differ with Aegis Native CLI, Markdown &amp; Zero-JS HTML reports plus safe <code>.reg</code> undo exporter.<br />
+      <a href="https://ahmedtechno.info/installdiff/">ahmedtechno.info/installdiff/</a> &nbsp;&middot;&nbsp; <a href="https://github.com/byahmadammar/installdiff">GitHub</a><br />
       <img src="https://img.shields.io/badge/Rust-Developer%20Tools-0F1623?style=flat-square&logo=rust&logoColor=white" alt="Rust · Developer Tools" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/byahmadammar/projmedic"><img src="./assets/logos/projmedic-logo.svg" width="44" height="44" alt="ProjMedic logo" /></a>&nbsp; <a href="https://github.com/byahmadammar/projmedic"><strong>ProjMedic</strong></a><br />
-      Offline Adobe Premiere Pro (<code>.prproj</code>) inspector, smart relinker &amp; repair tool<br />
+      <a href="https://github.com/byahmadammar/projmedic"><img src="./assets/logos/projmedic-logo.svg" width="44" height="44" alt="ProjMedic logo" /></a>&nbsp; <a href="https://github.com/byahmadammar/projmedic"><strong>ProjMedic</strong></a> &nbsp;<code>v1.1.0</code><br />
+      Offline Premiere Pro (<code>.prproj</code>) smart relinker with Aegis Native Fluent Light/Dark + Arabic RTL GUI &amp; Zero-JS HTML reports.<br />
+      <a href="https://ahmedtechno.info/projmedic/">ahmedtechno.info/projmedic/</a> &nbsp;&middot;&nbsp; <a href="https://github.com/byahmadammar/projmedic">GitHub</a><br />
       <img src="https://img.shields.io/badge/Rust-CLI%20%C2%B7%20GUI-0F1623?style=flat-square&logo=rust&logoColor=white" alt="Rust · CLI · GUI" />
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top" colspan="2">
-      <a href="https://github.com/byahmadammar/scoop-bucket"><img src="./assets/logos/scoop-bucket-logo.svg" width="44" height="44" alt="scoop-bucket logo" /></a>&nbsp; <a href="https://github.com/byahmadammar/scoop-bucket"><strong>scoop-bucket</strong></a><br />
-      Official Scoop bucket — <code>scoop bucket add byahmadammar https://github.com/byahmadammar/scoop-bucket</code><br />
-      <img src="https://img.shields.io/badge/Scoop-Windows-4B5563?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDVoMThsLTEuNSAxM2EyIDIgMCAwMS0yIDEuOEg2LjVhMiAyIDAgMDEtMi0xLjhMMyA1em00IDRsMyAzLTMgMyAxLjQgMS40TDEyLjggMTIgOC40IDcuNiA3IDl6bTUgNWg1djJoLTV2LTJ6Ii8%2BPC9zdmc%2B" alt="Scoop · Windows" />
+    <td colspan="2" valign="top">
+      <a href="https://github.com/byahmadammar/scoop-bucket"><img src="./assets/logos/scoop-bucket-logo.svg" width="44" height="44" alt="scoop-bucket logo" /></a>&nbsp; <a href="https://github.com/byahmadammar/scoop-bucket"><strong>scoop-bucket</strong></a> &nbsp;<code>8 Windows tools</code><br />
+      Official Scoop bucket packaging all 8 portable Windows tools (<code>aegisfiles</code>, <code>buildreap</code>, <code>clipaegis</code>, <code>agentscrub</code>, <code>projmedic</code>, <code>persistwatch</code>, <code>installdiff</code>, <code>netledger</code>) with pinned SHA-256 verification and persistent <code>data\</code> state:<br />
+      <pre lang="powershell"><code>scoop bucket add byahmadammar https://github.com/byahmadammar/scoop-bucket
+scoop install aegisfiles buildreap clipaegis agentscrub projmedic persistwatch installdiff netledger</code></pre>
+      <img src="https://img.shields.io/badge/Scoop-Windows%20%C2%B7%208%20Tools-4B5563?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDVoMThsLTEuNSAxM2EyIDIgMCAwMS0yIDEuOEg2LjVhMiAyIDAgMDEtMi0xLjhMMyA1em00IDRsMyAzLTMgMyAxLjQgMS40TDEyLjggMTIgOC40IDcuNiA3IDl6bTUgNWg1djJoLTV2LTJ6Ii8%2BPC9zdmc%2B" alt="Scoop · Windows · 8 Tools" />
     </td>
   </tr>
 </table>

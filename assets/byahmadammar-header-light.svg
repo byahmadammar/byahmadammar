@@ -1,6 +1,6 @@
 <svg id="svg-header-light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="svg-header-light-title svg-header-light-desc">
   <title id="svg-header-light-title">Ahmed Ammar (@byahmadammar) — Systems and Security Developer</title>
-  <desc id="svg-header-light-desc">Local-first, zero-telemetry tools built in pure Rust: ClipAegis, BuildReap, AegisFiles, and AgentScrub.</desc>
+  <desc id="svg-header-light-desc">Local-first, zero-telemetry tools built in pure Rust: AegisFiles, ClipAegis, BuildReap, AgentScrub, ProjMedic, PersistWatch, InstallDiff, and NetLedger.</desc>
   <style>
     #svg-header-light .bg { fill: #F7F9FC; }
     #svg-header-light .panel { fill: #FFFFFF; stroke: #C8D5E6; stroke-width: 1.5; }
@@ -57,7 +57,7 @@
 
   <!-- Subtle Bottom Metadata -->
   <line class="divider" x1="48" y1="264" x2="716" y2="264"/>
-  <text x="48" y="288" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="12"><tspan class="brand">ahmedtechno.info</tspan><tspan class="ink-muted">  ·  scoop bucket: byahmadammar/scoop-bucket</tspan></text>
+  <text x="48" y="288" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="12"><tspan class="brand">ahmedtechno.info</tspan><tspan class="ink-muted">  ·  scoop: byahmadammar/scoop-bucket (8 tools)</tspan></text>
 
   <!-- Right Tool Suite Index Card -->
   <rect x="752" y="34" width="408" height="252" rx="10" class="panel"/>
@@ -74,7 +74,7 @@
   </g>
     </g>
     <text x="820" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" class="ink">ClipAegis</text>
-    <text x="1142" y="72" text-anchor="end" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600" class="acc-clip">v1.1.0</text>
+    <text x="1142" y="72" text-anchor="end" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600" class="acc-clip">v1.2.0</text>
     <text x="820" y="91" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11" class="ink-muted">DPAPI + AES-256-GCM Vault · 0-Leak MCP</text>
     <line class="divider" x1="774" y1="106" x2="1142" y2="106"/>
   </g>  <g>
@@ -91,8 +91,8 @@
   </g>
     </g>
     <text x="820" y="128" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" class="ink">BuildReap</text>
-    <text x="1142" y="128" text-anchor="end" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600" class="acc-reap">v1.1.0</text>
-    <text x="820" y="147" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11" class="ink-muted">74-Rule Dev &amp; AI Bloat Reclaimer</text>
+    <text x="1142" y="128" text-anchor="end" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600" class="acc-reap">v1.2.0</text>
+    <text x="820" y="147" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11" class="ink-muted">77-Rule Dev &amp; AI Bloat Reclaimer</text>
     <line class="divider" x1="774" y1="162" x2="1142" y2="162"/>
   </g>  <g>
     <g transform="translate(772,168) scale(0.0703125)">
@@ -106,7 +106,7 @@
   </g>
     </g>
     <text x="820" y="184" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" class="ink">AegisFiles</text>
-    <text x="1142" y="184" text-anchor="end" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600" class="acc-files">v1.3.2</text>
+    <text x="1142" y="184" text-anchor="end" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600" class="acc-files">v1.3.3</text>
     <text x="820" y="203" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11" class="ink-muted">GPUI Portable File Manager · ~1 ms IPC</text>
     <line class="divider" x1="774" y1="218" x2="1142" y2="218"/>
   </g>  <g>
@@ -123,7 +123,7 @@
   </g>
     </g>
     <text x="820" y="240" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" class="ink">AgentScrub</text>
-    <text x="1142" y="240" text-anchor="end" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600" class="acc-scrub">v0.1.0</text>
+    <text x="1142" y="240" text-anchor="end" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600" class="acc-scrub">v0.2.0</text>
     <text x="820" y="259" font-family="'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace" font-size="11" class="ink-muted">Rust Log Compressor &amp; Redactor · MCP</text>
     
   </g>
